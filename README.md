@@ -1,14 +1,14 @@
-# Hi, I'm Fiza Noor 👋
+# Hi, I'm Fiza Noor 
 
 Software Engineering student at MAJU, Karachi. I build full-stack web apps with React and Next.js, and I'm growing toward backend and AI/ML engineering: systems, data, and models that make products smarter.
 
 ## 🔭 What I'm up to
-- 🚀 Building the React frontend for **[ShipSprint](https://www.npmjs.com/package/create-shipsprint)**, a CLI that scaffolds backend projects
-- 🧠 Working through an AI/ML roadmap: Python, ML fundamentals, and deploying models behind APIs
-- 🧩 Practicing DSA in C++
-- 📸 Sharing tech explainers on Instagram: [@thestacklog](https://instagram.com/thestacklog)
+-  Building the React frontend for **[ShipSprint](https://www.npmjs.com/package/create-shipsprint)**, a CLI that scaffolds backend projects
+-  Working through an AI/ML roadmap: Python, ML fundamentals, and deploying models behind APIs
+-  Practicing DSA in C++
+-  Sharing tech explainers on Instagram: [@thestacklog](https://instagram.com/thestacklog)
 
-## 🛠️ Tech Stack
+##  Tech Stack
 **Frontend:** React · Next.js · JavaScript · HTML · CSS · Tailwind CSS
 **Backend & Data:** Python · Node.js · MongoDB, PostgresSql
 **AI/ML:** Python ·NumPy, pandas, 
@@ -17,8 +17,8 @@ Software Engineering student at MAJU, Karachi. I build full-stack web apps with 
 
 
 
-## 🤝 Let's connect
-- 🌐 Portfolio: (https://portfolio-zeta-one-rlaiq1xe13.vercel.app/)
-- 💼 LinkedIn: https://linkedin/in/fizanor11
-- 📬 Email: fizanoor4122@gmail.com
+##  Let's connect
+-  Portfolio: (https://portfolio-zeta-one-rlaiq1xe13.vercel.app/)
+-  LinkedIn: https://linkedin/in/fizanor11
+-  Email: fizanoor4122@gmail.com
 
