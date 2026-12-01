@@ -1,6 +1,6 @@
 # Hi, I'm Fiza Noor 
 
-Software Engineering student at MAJU, Karachi. I build full-stack web apps with React and Next.js, and I'm growing toward backend and AI/ML engineering: systems, data, and models that make products smarter.
+Software Engineering student in Pakistan. I build full-stack web apps with React and Next.js, and I'm growing toward backend and AI/ML engineering: systems, data, and models that make products smarter.
 
 ##  What I'm up to
 -  Building the React frontend for **[ShipSprint](https://www.npmjs.com/package/create-shipsprint)**, a CLI that scaffolds backend projects
